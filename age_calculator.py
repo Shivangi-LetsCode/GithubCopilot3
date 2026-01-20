@@ -32,3 +32,5 @@ entry_day.grid(row=2, column=1)
 tk.Button(root, text="Calculate Age", command=calculate_age).grid(row=3, column=0, columnspan=2)
 
 root.mainloop()
+
+# age calculator
